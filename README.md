@@ -33,7 +33,7 @@
       <strong>🛠️ Selected Work</strong>
       <ul>
         <li><a href="https://bibekborgohain.axisbbg11.workers.dev"><strong>Portfolio</strong></a> — Personal developer website &amp; showcase</li>
-        <li><a href="https://github.com/axisbbg11-source/aiagentds"><strong>aiagentds</strong></a> — AI agent workflows &amp; data tooling (<code>Python</code>)</li>
+        <li><a href="https://github.com/bibekbg/aiagentds"><strong>aiagentds</strong></a> — AI agent workflows &amp; data tooling (<code>Python</code>)</li>
         <li><strong>Kaggle Datasets</strong> — Open-source ML &amp; exam datasets</li>
       </ul>
     </td>
@@ -49,28 +49,28 @@
 <br />
 
 <div align="center">
-  <img height="164" src="https://github-readme-stats.vercel.app/api?username=axisbbg11-source&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
-  <img height="164" src="https://github-readme-streak-stats.herokuapp.com/?user=axisbbg11-source&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=ff9d3b&currStreakLabel=f0f6fc&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" alt="GitHub Streak" />
+  <img height="164" src="https://github-readme-stats.vercel.app/api?username=bibekbg&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
+  <img height="164" src="https://github-readme-streak-stats.herokuapp.com/?user=bibekbg&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=ff9d3b&currStreakLabel=f0f6fc&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axisbbg11-source&layout=compact&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e" alt="Top Languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bibekbg&layout=compact&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=axisbbg11-source&theme=github-compact&bg_color=0d1117&color=8b949e&line=58a6ff&point=ff9d3b&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bibekbg&theme=github-compact&bg_color=0d1117&color=8b949e&line=58a6ff&point=ff9d3b&area=true&hide_border=true" alt="Contribution Activity Graph" />
 </div>
 
 <br />
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/axisbbg11-source/axisbbg11-source/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/axisbbg11-source/axisbbg11-source/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/axisbbg11-source/axisbbg11-source/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bibekbg/bibekbg/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bibekbg/bibekbg/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/bibekbg/bibekbg/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
