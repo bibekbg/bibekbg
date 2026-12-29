@@ -1,11 +1,19 @@
 <div align="center">
   <img src="./bibek_pixel_header.svg" alt="BIBEK BORGOHAIN" width="100%" />
   <br /><br />
-  🌐 <a href="https://bibekborgohain.axisbbg11.workers.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  💼 <a href="https://www.linkedin.com/in/bibek-borgohain-059a7839b/">LinkedIn</a> &nbsp;·&nbsp;
-  𝕏 <a href="https://x.com/Bibek_bg1">@Bibek_bg1</a> &nbsp;·&nbsp;
-  ✉️ <a href="mailto:bibekborgohain086@gmail.com">Email</a> &nbsp;·&nbsp;
-  📍 India
+  <a href="https://bibekborgohain.axisbbg11.workers.dev">
+    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/bibek-borgohain-059a7839b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/Bibek_bg1">
+    <img src="https://img.shields.io/badge/@Bibek__bg1-0d1117?style=for-the-badge&logo=x&logoColor=f0f6fc" alt="X" />
+  </a>
+  <a href="mailto:bibekborgohain086@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=f0f6fc" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/India-0d1117?style=for-the-badge&logoColor=f0f6fc" alt="India" />
 </div>
 
 <br />
@@ -24,9 +32,8 @@
     <td width="50%" valign="top">
       <strong>🛠️ Selected Work</strong>
       <ul>
-        <li><a href="https://bibekborgohain.axisbbg11.workers.dev"><strong>Portfolio</strong></a> — Personal developer website &amp; interactive showcase</li>
-        <li><a href="https://github.com/axisbbg11-source/aiagentds"><strong>aiagentds</strong></a> — Autonomous AI agent workflows &amp; data tooling (<code>Python</code>)</li>
-        <li><a href="https://github.com/axisbbg11-source/zeropsbugfinder"><strong>zeropsbugfinder</strong></a> — Automated bug discovery &amp; code analysis tool (<code>Python</code>)</li>
+        <li><a href="https://bibekborgohain.axisbbg11.workers.dev"><strong>Portfolio</strong></a> — Personal developer website &amp; showcase</li>
+        <li><a href="https://github.com/axisbbg11-source/aiagentds"><strong>aiagentds</strong></a> — AI agent workflows &amp; data tooling (<code>Python</code>)</li>
         <li><strong>Kaggle Datasets</strong> — Open-source ML &amp; exam datasets</li>
       </ul>
     </td>
@@ -42,14 +49,20 @@
 <br />
 
 <div align="center">
-  <img height="164" src="https://github-readme-stats.vercel.app/api?username=axisbbg11-source&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&icon_color=4f8bff&text_color=8b949e" alt="GitHub Stats" />
-  <img height="164" src="https://github-readme-streak-stats.herokuapp.com/?user=axisbbg11-source&background=0d1117&border=30363d&stroke=30363d&ring=4f8bff&fire=ff9d3b&currStreakLabel=f0f6fc&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" alt="GitHub Streak" />
+  <img height="164" src="https://github-readme-stats.vercel.app/api?username=axisbbg11-source&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
+  <img height="164" src="https://github-readme-streak-stats.herokuapp.com/?user=axisbbg11-source&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=ff9d3b&currStreakLabel=f0f6fc&sideLabels=8b949e&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=axisbbg11-source&theme=github-compact&bg_color=0d1117&color=8b949e&line=4f8bff&point=ff9d3b&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=axisbbg11-source&layout=compact&bg_color=0d1117&border_color=30363d&title_color=f0f6fc&text_color=8b949e" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=axisbbg11-source&theme=github-compact&bg_color=0d1117&color=8b949e&line=58a6ff&point=ff9d3b&area=true&hide_border=true" alt="Contribution Activity Graph" />
 </div>
 
 <br />
