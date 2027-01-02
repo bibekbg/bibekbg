@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 92" width="100%" height="92" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1100" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#238636" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#39d353" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f9a8d4" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#161b22" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#1f2937" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#161b22" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect x="1" y="1" width="1098" height="90" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .w1 { animation: waveSlide 7s ease-in-out infinite; }
+    .w2 { animation: waveSlide2 9s ease-in-out infinite; }
+    .p1 { animation: drift 6.5s linear infinite; }
+    .p2 { animation: drift 8s linear infinite 2s; }
+    .p3 { animation: drift 7.2s linear infinite 4s; }
+    @keyframes waveSlide {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-45px); }
+    }
+    @keyframes waveSlide2 {
+      0%, 100% { transform: translateX(-30px); }
+      50% { transform: translateX(25px); }
+    }
+    @keyframes drift {
+      0% { transform: translate(0, -10px) rotate(0deg); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.75; }
+      100% { transform: translate(-150px, 95px) rotate(220deg); opacity: 0; }
+    }
+  </style>
+  <g clip-path="url(#fclip)">
+    <rect x="1" y="1" width="1098" height="90" rx="12" fill="url(#fbg)"/>
+    <path class="w1" d="M-60 54 C180 28, 360 76, 560 46 C760 16, 940 68, 1180 42 L1180 100 L-60 100 Z" fill="url(#wave1)"/>
+    <path class="w2" d="M-60 66 C200 44, 420 82, 620 58 C820 34, 980 76, 1180 56 L1180 100 L-60 100 Z" fill="url(#wave2)"/>
+    <ellipse class="p1" cx="920" cy="14" rx="4.5" ry="2.2" fill="#fbcfe8"/>
+    <ellipse class="p2" cx="620" cy="10" rx="4" ry="2" fill="#f9a8d4"/>
+    <ellipse class="p3" cx="280" cy="14" rx="4.5" ry="2.2" fill="#39d353" opacity="0.7"/>
+  </g>
+  <rect x="1" y="1" width="1098" height="90" rx="12" stroke="#30363d" stroke-width="1"/>
+</svg>
