@@ -62,12 +62,6 @@
 <br />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bibekbg&bg_color=0d1117&color=8b949e&line=39d353&point=f9a8d4&area=true&area_color=196c2e&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
-</div>
-
-<br />
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bibekbg/bibekbg/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bibekbg/bibekbg/output/github-contribution-grid-snake.svg" />
