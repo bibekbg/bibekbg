@@ -26,12 +26,13 @@
         <li><strong>AI &amp; ML Systems:</strong> Autonomous AI agents and workflow automation</li>
         <li><strong>Computer Vision:</strong> Real-time pipelines with <code>OpenCV</code> and <code>TensorFlow</code></li>
         <li><strong>Core Engineering:</strong> Performance-focused builds in <code>Python</code>, <code>C</code>, and <code>C++</code></li>
-        <li><strong>Open Source:</strong> Structured ML datasets and developer tooling</li>
+        <li><strong>Open Source:</strong> Contributor to <a href="https://github.com/accordproject"><code>Accord Project</code></a>; ML datasets &amp; tooling</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <strong>🛠️ Selected Work</strong>
       <ul>
+        <li><a href="https://github.com/accordproject/markdown-transform/pulls?q=is%3Apr+author%3Abibekbg"><strong>Accord Project</strong></a> — Merged fixes in <code>markdown-transform</code> (<a href="https://github.com/accordproject/markdown-transform/pull/717">#717</a>, <a href="https://github.com/accordproject/markdown-transform/pull/719">#719</a>)</li>
         <li><a href="https://bibekborgohain.axisbbg11.workers.dev"><strong>Portfolio</strong></a> — Personal developer website &amp; showcase</li>
         <li><a href="https://github.com/bibekbg/aiagentds"><strong>aiagentds</strong></a> — AI agent workflows &amp; data tooling (<code>Python</code>)</li>
         <li><strong>Kaggle Datasets</strong> — Open-source ML &amp; exam datasets</li>
